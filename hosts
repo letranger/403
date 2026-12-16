@@ -38,6 +38,7 @@ fe80::1%lo0	localhost
 210.70.138.118 https://crazygames.com/
 210.70.138.118 wormate.io
 210.70.138.118 wormax.io
+210.70.138.118 wormax2.io
 
 # LABCTL-BLOCK-C3POOL start （阻斷挖礦礦池，由 LabCtl 新增 2026-10-14）
 127.0.0.1	c3pool.org
